@@ -1,4 +1,4 @@
-!pip install streamlit -q
+
 import streamlit as st
 
 GRADE_BOUNDARIES = [(70, "First"), (60, "2:1"), (50, "2:2"), (40, "Third")]
